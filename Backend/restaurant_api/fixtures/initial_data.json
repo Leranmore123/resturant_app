@@ -1,0 +1,136 @@
+[
+  {
+    "model": "api.category",
+    "pk": 1,
+    "fields": {
+      "name": "Pizza",
+      "description": "Delicious Italian pizzas",
+      "icon": "pizza",
+      "color": "#FF6B6B",
+      "is_active": true
+    }
+  },
+  {
+    "model": "api.category",
+    "pk": 2,
+    "fields": {
+      "name": "Burger",
+      "description": "Juicy burgers with fries",
+      "icon": "hamburger",
+      "color": "#4ECDC4",
+      "is_active": true
+    }
+  },
+  {
+    "model": "api.category",
+    "pk": 3,
+    "fields": {
+      "name": "Sushi",
+      "description": "Fresh Japanese sushi",
+      "icon": "fish",
+      "color": "#45B7D1",
+      "is_active": true
+    }
+  },
+  {
+    "model": "api.category",
+    "pk": 4,
+    "fields": {
+      "name": "Pasta",
+      "description": "Italian pasta dishes",
+      "icon": "noodles",
+      "color": "#96CEB4",
+      "is_active": true
+    }
+  },
+  {
+    "model": "api.menuitem",
+    "pk": 1,
+    "fields": {
+      "category": 1,
+      "name": "Margherita Pizza",
+      "description": "Fresh tomatoes, mozzarella, basil",
+      "price": 14.99,
+      "image": "menu_items/margherita.jpg",
+      "is_available": true,
+      "is_vegetarian": true,
+      "is_spicy": false,
+      "preparation_time": 20,
+      "rating": 4.5,
+      "reviews_count": 128
+    }
+  },
+  {
+    "model": "api.menuitem",
+    "pk": 2,
+    "fields": {
+      "category": 2,
+      "name": "Spicy Chicken Burger",
+      "description": "Grilled chicken, jalapenos, spicy sauce",
+      "price": 12.99,
+      "image": "menu_items/burger.jpg",
+      "is_available": true,
+      "is_vegetarian": false,
+      "is_spicy": true,
+      "preparation_time": 15,
+      "rating": 4.3,
+      "reviews_count": 95
+    }
+  },
+  {
+    "model": "api.offer",
+    "pk": 1,
+    "fields": {
+      "title": "50% OFF",
+      "description": "on first order",
+      "code": "WELCOME50",
+      "discount_percentage": 50,
+      "valid_from": "2024-01-01T00:00:00Z",
+      "valid_to": "2024-12-31T23:59:59Z",
+      "is_active": true
+    }
+  },
+  {
+    "model": "api.offer",
+    "pk": 2,
+    "fields": {
+      "title": "Free Delivery",
+      "description": "on orders above ₹500",
+      "code": "FREEDEL",
+      "discount_percentage": 100,
+      "valid_from": "2024-01-01T00:00:00Z",
+      "valid_to": "2024-12-31T23:59:59Z",
+      "is_active": true
+    }
+  },
+  {
+    "model": "bookings.table",
+    "pk": 1,
+    "fields": {
+      "table_number": "T1",
+      "capacity": 2,
+      "location": "indoor",
+      "is_available": true
+    }
+  },
+  {
+    "model": "bookings.table",
+    "pk": 2,
+    "fields": {
+      "table_number": "T2",
+      "capacity": 4,
+      "location": "indoor",
+      "is_available": true
+    }
+  },
+  {
+    "model": "bookings.table",
+    "pk": 3,
+    "fields": {
+      "table_number": "T3",
+      "capacity": 6,
+      "location": "outdoor",
+      "is_available": true
+    }
+  }
+]

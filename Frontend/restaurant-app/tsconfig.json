@@ -1,0 +1,21 @@
+{
+  "extends": "expo/tsconfig.base",
+  "compilerOptions": {
+    "strict": true,
+    "paths": {
+      "@/*": [
+        "./*"
+      ]
+    }
+  },
+  "include": [
+    "**/*.ts",
+    "**/*.tsx",
+    "app/_layout.jsx",
+    "app/(tabs)/index.jsx",
+    "app/(tabs)/explore.jsx",
+    "app/(tabs)/_layout.jsx",
+    "app/modal.jsx",
+    "constants/theme.js"
+  ]
+}
